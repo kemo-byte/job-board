@@ -21,7 +21,7 @@
                     
                     <div class="mb-4 font-semibold">Experience</div>
 
-                    <x-radio-group name="experience" :options="\App\Models\Job::$experience" />
+                    <x-radio-group name="experience" :options="array_combine(array_map('ucfirst',\App\Models\Job::$experience),\App\Models\Job::$experience)" />
                     
                     
                 </div>
