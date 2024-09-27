@@ -9,7 +9,7 @@
     </button>
     @endif
 
-    <input x-ref="input-{{ $name }}" type="text"
+    <input x-ref="input-{{ $name }}" type="{{ $type }}"
     placeholder="{{ $placeholder }}" 
     name="{{ $name }}" 
     value="{{ $value }}"  
