@@ -12,6 +12,11 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+          \App\Models\User::factory()->create([
+            'name' => 'Kamal Kafi',
+            'email' => 'kamalkafi12@gmail.com',
+        ]);
+    
         \App\Models\User::factory(300)->create();
 
         $users = \App\Models\User::all()->shuffle();
