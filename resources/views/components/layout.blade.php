@@ -48,6 +48,7 @@
                 <p>{{ session('success') }}</p>
             </div>
         @endif
+        
         {{ $slot }}
     </body>
 </html>
