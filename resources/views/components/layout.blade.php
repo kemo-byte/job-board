@@ -12,7 +12,7 @@
         {{-- <script src="{{ asset('tailwindcss.css') }}"></script>
         <script src="{{asset('alpine.min.js')}}" defer></script>
 
-     --}}
+    --}}
         
     </head>
     <body class="mx-auto mt-10 max-w-2xl bg-gradient-to-r  from-indigo-100 from-10% via-sky-100 via-30% to-emerald-100 to-90% text-slate-700">
@@ -25,7 +25,9 @@
             <ul class="flex space-x-2">
                 @auth
                     <li>
-                        {{ auth()->user()->name ?? 'Anynomus' }}
+                        <a href="{{ route('my-job-applications.index') }}">
+                            {{ auth()->user()->name ?? 'Anynomus' }} : Applications
+                        </a>
                     </li>
                     <li>
                         <form action="{{ route('auth.destroy') }}" method="POST">
