@@ -7,7 +7,6 @@ use Illuminate\Support\Facades\Auth;
 
 class AuthController extends Controller
 {
-   
     /**
      * Show the form for creating a new resource.
      */
@@ -33,7 +32,7 @@ class AuthController extends Controller
         if(Auth::attempt($credentials, $remember)){
             return redirect()->intended('/');
         } else {
-            return redirect()->back()->with('error', 'Invalide credentials');
+            return redirect()->back()->with('error', 'Invalid credentials');
         }
     }
 
