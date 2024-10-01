@@ -38,7 +38,13 @@
                 <div>
                         <x-label for="category" :required="true" >Category</x-label>
 
-                       <x-radio-group name="category" :allOption="false" :options="\App\Models\Job::$category" :value="old('experience')"/>
+                       <x-radio-group name="category" :allOption="false" 
+
+                       :options="array_combine(
+                        array_map('ucfirst', \App\Models\Job::$category), 
+                        \App\Models\Job::$category,
+                        )"
+                        :value="old('category')"/>
 
                 </div>
                 
